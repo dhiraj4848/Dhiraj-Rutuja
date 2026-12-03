@@ -58,6 +58,7 @@ img { display: block; max-width: 100%; }
 .section-auto { min-height: auto; padding-top: 56px; padding-bottom: 56px; }
 
 .script { font-family: var(--font-script), cursive; font-weight: 400; }
+.monogram { font-family: var(--font-monogram), cursive; font-weight: 400; }
 .caps { font-family: var(--font-caps), serif; letter-spacing: 0.14em; text-transform: uppercase; }
 
 .btn {
@@ -212,7 +213,7 @@ img { display: block; max-width: 100%; }
 }
 .cele-bottom {
   position: absolute;
-  bottom: 15%;
+  bottom: 6%;
   left: 50%;
   transform: translateX(-50%);
   width: 94%;

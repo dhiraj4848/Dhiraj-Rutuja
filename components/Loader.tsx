@@ -48,7 +48,7 @@ export default function Loader() {
               boxShadow: "0 8px 30px rgba(179,38,30,.35)",
             }}
           >
-            <span className="script" style={{ fontSize: 40 }}>
+            <span className="monogram" style={{ fontSize: 52, lineHeight: 1 }}>
               {invite.monogram}
             </span>
           </motion.div>

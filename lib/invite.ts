@@ -69,6 +69,7 @@ export const invite = {
     { src: "/photos/1.jpg", caption: "Where it all began" },
     { src: "/photos/2.jpg", caption: "Two hearts, one story" },
     { src: "/photos/3.jpg", caption: "Forever starts here" },
+    { src: "/photos/4.jpg", caption: "Together, always" },
   ] as Moment[],
 
   // The three functions from the card, in chronological order.
