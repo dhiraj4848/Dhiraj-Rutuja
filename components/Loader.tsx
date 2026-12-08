@@ -9,6 +9,10 @@ export default function Loader() {
   const [show, setShow] = useState(true);
 
   useEffect(() => {
+    // Always open on the first page: don't let the browser restore scroll.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+
     document.body.classList.add("locked");
     const t = setTimeout(() => setShow(false), 1600);
     return () => {
